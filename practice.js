@@ -61,7 +61,7 @@
     bodyOverflow = keepOverflow;
     document.body.style.overflow = 'hidden';
     var S = {
-      k: k, from: from, mode: mode || 'trace', polys: StrokeOrder.strokesToPolylines(k.strokes),
+      k: k, from: from, mode: mode || 'practice', polys: StrokeOrder.strokesToPolylines(k.strokes),
       accepted: 0, mistakes: 0, done: false, animating: false, drawing: null, timers: [], finished: false
     };
     cur = S;
@@ -295,8 +295,8 @@
   function init() {
     var bm = document.getElementById('kjPracOpen');
     var bf = document.getElementById('kjFsPracOpen');
-    if (bm) bm.addEventListener('click', function () { if (typeof currentModalKanji !== 'undefined' && currentModalKanji) mount(currentModalKanji, 'modal', 'trace'); });
-    if (bf) bf.addEventListener('click', function () { if (typeof fsCurrentKanji !== 'undefined' && fsCurrentKanji) mount(fsCurrentKanji, 'fs', 'trace'); });
+    if (bm) bm.addEventListener('click', function () { if (typeof currentModalKanji !== 'undefined' && currentModalKanji) mount(currentModalKanji, 'modal', 'practice'); });
+    if (bf) bf.addEventListener('click', function () { if (typeof fsCurrentKanji !== 'undefined' && fsCurrentKanji) mount(fsCurrentKanji, 'fs', 'practice'); });
     // Escは、練習の画面だけを閉じる（もとの画面は残す）
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && cur) { e.stopImmediatePropagation(); unmount(); }
